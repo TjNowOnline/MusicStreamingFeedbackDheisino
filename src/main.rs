@@ -99,7 +99,7 @@ fn run_baseline_demo() {
     println!("Bemærk: Denne version vil crashe ved fejl!");
     println!("Prøv at uncommente fejl-scenarierne nedenfor for at se panic:\n");
     
-    // UNCOMMENT DISSE FOR AT SE PANIC/CRASHES:
+    // Dette er til Panic/Crashes, fjern // for at se dem
     // app.create_playlist_baseline("Rock Classics"); // Duplikat!
     // app.add_song_baseline("Pop Hits", Song { title: "Test".to_string(), artist: "Test".to_string() }); // Liste findes ikke!
     // app.play_song_baseline("Rock Classics", "Unknown Song", true); // Sang findes ikke!
